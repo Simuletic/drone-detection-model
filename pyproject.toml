@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "simuletic-drone"
+version = "1.0.0"
+description = "Daytime drone detection from fixed ground cameras. Noncommercial research and testing."
+readme = "README.md"
+license = "LicenseRef-Simuletic-Drone-Community-1.0"
+license-files = ["LICENSE", "NOTICE.md", "notices/*", "BENCHMARKS.md"]
+requires-python = ">=3.11"
+dependencies = [
+  "torch>=2.6",
+  "torchvision>=0.21",
+  "transformers==5.20.0",
+  "numpy>=1.26",
+  "scipy>=1.12",
+  "opencv-python-headless>=4.10",
+  "pillow>=10",
+  "safetensors>=0.5",
+  "huggingface-hub>=1.0"
+]
+
+[project.scripts]
+simuletic-drone = "simuletic_drone.__main__:main"
+simuletic-drone-score = "simuletic_drone.score:main"
+
+[project.urls]
+Homepage = "https://simuletic.com/models/drone-detection-model"
+Repository = "https://github.com/Simuletic/drone-detection-model"
+Guide = "https://simuletic.com/guides/test-drone-detection-on-cctv"
+
+[tool.setuptools]
+packages = ["simuletic_drone", "simuletic_drone._engine"]
+
+[tool.setuptools.package-data]
+simuletic_drone = ["*.json"]

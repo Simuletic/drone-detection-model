@@ -1,0 +1,1380 @@
+{
+  "engine": {
+    "profiles": {
+      "recall": {
+        "threshold": 0.510471,
+        "steps": [
+          {
+            "base": "bc",
+            "aux": "",
+            "rule": {
+              "sky": 1.12,
+              "contextual": true,
+              "idle": 2.3,
+              "transient": 2.3,
+              "clutter": 1.1,
+              "confirm": true,
+              "check": 1.85,
+              "at": 0.235229
+            }
+          },
+          {
+            "base": "5",
+            "aux": "",
+            "rule": {
+              "sky": 1.78,
+              "contextual": true,
+              "across": 0.85,
+              "idle": 1.18,
+              "transient": 3.6,
+              "clutter": 1.4,
+              "confirm": true,
+              "check": 1.85,
+              "at": 0.432746
+            }
+          }
+        ],
+        "quality": {
+          "fog": 1.05,
+          "fixed": 0.83,
+          "open": 0.35,
+          "width": 16.0,
+          "minimum": 0.31
+        },
+        "alias": "four",
+        "description": "bc1 double 51 broad G1.85"
+      },
+      "strict": {
+        "threshold": 0.5,
+        "steps": [
+          {
+            "base": "bc",
+            "aux": "",
+            "rule": {
+              "sky": 0.95,
+              "contextual": true,
+              "idle": 1.9,
+              "transient": 1.82,
+              "clutter": 0.87,
+              "check": 1.85,
+              "at": 0.435085
+            }
+          },
+          {
+            "base": "5",
+            "aux": "",
+            "rule": {
+              "mode": "open",
+              "boost": -0.52,
+              "repeat": 2.2,
+              "unmoved": 0.34,
+              "wall": 2.8,
+              "shape": 0.46,
+              "check": 1.85,
+              "at": 0.718514
+            }
+          }
+        ],
+        "quality": {
+          "fog": 1.05,
+          "fixed": 0.83,
+          "open": 0.35,
+          "width": 16.0,
+          "minimum": 0.31
+        },
+        "alias": "fourS",
+        "description": "bc1 steady 51 hover G1.85"
+      }
+    },
+    "variants": {
+      "motion": {
+        "source": "residual",
+        "threshold": 0.5,
+        "params": {
+          "lift": 0,
+          "clear": 0,
+          "sky": 0.52,
+          "track": 0.83,
+          "detail": 0.43
+        },
+        "fixed": 1.0
+      }
+    },
+    "fusion": {
+      "day": {
+        "cut": 6.0,
+        "sky": 0.0,
+        "move": 0.0,
+        "width": 0.0,
+        "air": 0.27,
+        "free": 1.0,
+        "wide": 0.28,
+        "startup": 0.67,
+        "still": 1.2,
+        "index": 4,
+        "crowd": 0.19,
+        "solo": 0.68,
+        "high": true,
+        "weights": [
+          "small279",
+          "mixed51",
+          "mixed101"
+        ],
+        "threshold": 0.5,
+        "trial": 31
+      },
+      "sparse": {
+        "cut": 6.0,
+        "sky": 0.0,
+        "move": 0.0,
+        "width": 0.0,
+        "air": 1.0,
+        "free": 1.0,
+        "wide": 1.0,
+        "startup": 0.67,
+        "still": 1.2,
+        "index": 0,
+        "crowd": 1.0,
+        "solo": 1.0,
+        "high": true,
+        "weights": [
+          "small279",
+          "mixed51",
+          "mixed101"
+        ],
+        "threshold": 0.5,
+        "trial": 0
+      }
+    },
+    "rankers": {
+      "small279": {
+        "file": "weights/ranking/small279.json",
+        "sha": "3dfe69e8967d706ae2c7b4ac6f17e634bc06ae02626e557a437b00791f9b627c"
+      },
+      "mixed51": {
+        "file": "weights/ranking/mixed51.json",
+        "sha": "c42d771daec0492b9689713c460a133b04c7af9505725720451f892823d345f7"
+      },
+      "mixed101": {
+        "file": "weights/ranking/mixed101.json",
+        "sha": "7be84b45301a1b809e3013b69b0d1127eacf9be4905ef22f80a66ae7713fff2d"
+      }
+    },
+    "models": {
+      "b": {
+        "tag": "campus1i300/640f",
+        "mode": "rgb",
+        "folder": "weights/site",
+        "size": 640,
+        "hashes": {
+          "model.safetensors": "3c5b8a025a220c34abb330f5d5fd3813fd2fd09c593c8183ec6cef98ffa5540b",
+          "config.json": "0992fb68dc6736915db02973b3d723e07636d975629f4ea39b726d9d34bdb766"
+        }
+      },
+      "c": {
+        "tag": "alert1i350/640f",
+        "mode": "rgb",
+        "folder": "weights/mixed",
+        "size": 640,
+        "hashes": {
+          "model.safetensors": "92f03c56689fd1a37cc5c4ca5550c89d85fed8d82eaee7447ba77df6058a4464",
+          "config.json": "0992fb68dc6736915db02973b3d723e07636d975629f4ea39b726d9d34bdb766"
+        }
+      },
+      "5": {
+        "tag": "clear4/640f",
+        "mode": "rgb",
+        "folder": "weights/small",
+        "size": 640,
+        "hashes": {
+          "model.safetensors": "40d915d4d55065ce2946700d253a3ab2e414b3b7cf91f591491a994d9b6f163a",
+          "config.json": "0992fb68dc6736915db02973b3d723e07636d975629f4ea39b726d9d34bdb766"
+        }
+      },
+      "objects": {
+        "tag": "objects",
+        "mode": "rgb",
+        "folder": "weights/context",
+        "size": 512,
+        "hashes": {
+          "model.safetensors": "497b1dbcc8f9d115b806fb82d140d7e22e5b5c3fba45abefef39dd4f99c1f737",
+          "config.json": "bee6f42c3ab26f9c11064a72080d87c6298d7b7fa0b49c0403ddb4db22020071"
+        }
+      },
+      "residual": {
+        "folder": "weights/change",
+        "mode": "temporal",
+        "size": 640,
+        "tag": "flow4/640m",
+        "hashes": {
+          "model.safetensors": "f2b0821be98b5e2b0dda08559c7671544f9bf5b009047166820e7becae9165b0",
+          "config.json": "0992fb68dc6736915db02973b3d723e07636d975629f4ea39b726d9d34bdb766"
+        }
+      },
+      "sequence": {
+        "folder": "weights/sequence",
+        "mode": "stack",
+        "size": 640,
+        "tag": "streak/640m",
+        "hashes": {
+          "model.safetensors": "b733c61a285b8a5b8d7d25e553647b0fda46c1927ea325bb8a14e670cf221a86"
+        }
+      },
+      "high": {
+        "folder": "weights/sequence",
+        "mode": "stack",
+        "size": 960,
+        "tag": "streak/960m",
+        "hashes": {
+          "model.safetensors": "b733c61a285b8a5b8d7d25e553647b0fda46c1927ea325bb8a14e670cf221a86"
+        }
+      }
+    },
+    "native": {
+      "simple": {
+        "file": "weights/native/simple.safetensors",
+        "sha": "87743109cb60ae521c1347a01691b54778aaeb48f9d196f4110dad465a8e7028",
+        "mode": "stats"
+      },
+      "quality": {
+        "file": "weights/native/quality.safetensors",
+        "sha": "6f447231295d3b1fa0f656f6bdc8eb33978da12928143b42b05e78a70d9f9e34",
+        "mode": "stats"
+      },
+      "motion": {
+        "file": "weights/native/motion.safetensors",
+        "sha": "620aaa130da76beb06364eb68dda2028825957b25e86810986f945ab4d0255a2",
+        "mode": "joint"
+      },
+      "patches": {
+        "file": "weights/native/patches.safetensors",
+        "sha": "621668e12a7e7bb89b70bafccb5276e3b237eee1b435de802dc5faef12d18846",
+        "mode": "joint"
+      }
+    },
+    "profiles15": {
+      "daytime": {
+        "logit": 0.8057,
+        "post": 0.4212,
+        "agree": -1.2158,
+        "motion": 0.9843,
+        "similar": 0.7795,
+        "raw": 0.5154,
+        "spine": 0.2265,
+        "lower": 0.4361,
+        "patch": 0.5704,
+        "location": 0.5038,
+        "edge": 0.5924,
+        "history": 2,
+        "floor": -1.6434,
+        "wall": 0.7113,
+        "busy": 0.839,
+        "same": 0.8049,
+        "visits": 1,
+        "rate": 0.1474,
+        "still": 0.7573,
+        "grey": 0.2004,
+        "light": 0.6999,
+        "both": 0.0,
+        "pair": 0.8746,
+        "size": 13.276,
+        "shade": 0.1844,
+        "travel": 0.1236,
+        "rough": 0.1198
+      }
+    },
+    "support14": [
+      {
+        "file": "weights/support14/fixture0.safetensors",
+        "sha": "7e5a7eeaf736ed39a007b8b9a99d5ff02c4283ba839fc65578ecbc37f244fb4f"
+      },
+      {
+        "file": "weights/support14/fixture1.safetensors",
+        "sha": "5116f4c6dc44537dfd209800dc9f64d908ae12da05b870011bb707ccd428034d"
+      }
+    ],
+    "outdoor": {
+      "outdoor": {
+        "relax": 0.35633,
+        "stationary": 0.55454,
+        "glint": 0.36227,
+        "tree": 1.36476,
+        "low": 0.21862,
+        "reach": 0.77,
+        "free": 0.99026,
+        "parked": 1.13792,
+        "surface": 0.49087,
+        "bush": 2.70375,
+        "dim": 1.11656,
+        "cities": 0.75599,
+        "confirm": 0.65187,
+        "speed": 1.0753,
+        "air": 1.103,
+        "other": 0.08412,
+        "trusted": 0.81769,
+        "third": 0.59057,
+        "tight": 0.97319,
+        "floor": 0.56472,
+        "cut": 0.65767
+      }
+    },
+    "final": {
+      "lookout": {
+        "static": 1.1538,
+        "fade": 0.2127,
+        "recur": 2.2765,
+        "fog": 0.9228,
+        "twig": 0.7361,
+        "wire": 1.3101,
+        "surface": 1.1476,
+        "safety": 0.9564,
+        "strict": 0.7925,
+        "wide": 0.8388,
+        "free": 0.573,
+        "limit": 1.3516,
+        "save": 1.349,
+        "light": 0.5532,
+        "dust": 0.0345,
+        "recover": 2.5523,
+        "air": 3.2,
+        "lift": 1.4821,
+        "cut": 0.7012,
+        "body": 0.8063,
+        "lock": 0.3351,
+        "leaves": 0.9319,
+        "escape": 0.7203,
+        "damping": 0.7944,
+        "edges": 0.4921,
+        "noise": 0.211,
+        "open": 0.2102,
+        "luma": 0.0928,
+        "boost": 0.1967,
+        "second": 0.7426,
+        "minimum": 1
+      },
+      "drift": {
+        "static": 0.4985,
+        "fade": 0.4315,
+        "recur": 1.5844,
+        "fog": 1.4523,
+        "twig": 0.845,
+        "wire": 1.4643,
+        "surface": 1.7477,
+        "safety": 0.8595,
+        "strict": 1.3122,
+        "wide": 0.772,
+        "free": 0.6597,
+        "limit": 1.2265,
+        "save": 1.2,
+        "light": 0.2227,
+        "dust": 0.1402,
+        "recover": 2.2303,
+        "air": 1.6502,
+        "lift": 1.5039,
+        "cut": 0.696,
+        "body": 0.3845,
+        "lock": 0.4094,
+        "leaves": 1.2401,
+        "escape": 0.6569,
+        "damping": 0.8607,
+        "edges": 0.3986,
+        "noise": 0.2886,
+        "open": 0.2042,
+        "luma": 0.1637,
+        "boost": 0.2443,
+        "second": 0.7622,
+        "minimum": 1
+      },
+      "farview": {
+        "static": 0.6461,
+        "fade": 0.3705,
+        "recur": 1.7721,
+        "fog": 1.0715,
+        "twig": 0.9833,
+        "wire": 1.1644,
+        "surface": 0.9712,
+        "safety": 1.5227,
+        "strict": 0.795,
+        "wide": 1.1037,
+        "free": 0.8741,
+        "limit": 1.5738,
+        "save": 1.2635,
+        "light": 0.5136,
+        "dust": 0.0686,
+        "recover": 1.3141,
+        "air": 3.2,
+        "lift": 1.3216,
+        "cut": 0.5599,
+        "body": 0.8606,
+        "lock": 0.4458,
+        "leaves": 0.9697,
+        "escape": 0.8062,
+        "damping": 0.622,
+        "edges": 0.64,
+        "noise": 0.2604,
+        "open": 0.1374,
+        "luma": 0.1075,
+        "boost": 0.3306,
+        "second": 0.8596,
+        "minimum": 0.9996
+      },
+      "reserve": {
+        "static": 1.1942,
+        "fade": 0.5641,
+        "recur": 1.5731,
+        "fog": 0.9604,
+        "twig": 0.685,
+        "wire": 1.0945,
+        "surface": 1.2432,
+        "safety": 0.849,
+        "strict": 0.9761,
+        "wide": 1.0432,
+        "free": 0.6161,
+        "limit": 1.6675,
+        "save": 0.9656,
+        "light": 0.142,
+        "dust": 0.1285,
+        "recover": 2.8071,
+        "air": 0.6277,
+        "lift": 1.4885,
+        "cut": 0.664,
+        "body": 0.3888,
+        "lock": 1.2321,
+        "leaves": 1.2538,
+        "escape": 0.662,
+        "damping": 1.1432,
+        "edges": 0.4874,
+        "noise": 0.1278,
+        "open": 0.139,
+        "luma": 0.1634,
+        "boost": 0.4232,
+        "second": 0.7996,
+        "minimum": 1
+      },
+      "unrestricted": {
+        "static": 0.7874,
+        "fade": 0.2514,
+        "recur": 0.9514,
+        "fog": 0.9756,
+        "twig": 1.3062,
+        "wire": 0.8029,
+        "surface": 1.2233,
+        "safety": 0.9253,
+        "strict": 1.3856,
+        "wide": 0.7832,
+        "free": 0.4659,
+        "limit": 0.6033,
+        "save": 1.0467,
+        "light": 0.312,
+        "dust": 0.0658,
+        "recover": 0.6329,
+        "air": 1.1118,
+        "lift": 0.0435,
+        "cut": 0.4846
+      }
+    },
+    "sentry": {
+      "skyguard": {
+        "sky": {
+          "wide": 1.0181,
+          "air": 0.5035,
+          "quiet": 0.5155,
+          "forgive": 0.4806,
+          "static": 1.7778,
+          "still": 0.852,
+          "root": 1.2474,
+          "green": 1.6713,
+          "attach": 0.6475,
+          "wear": 1.3629,
+          "repeat": 0.1914,
+          "shine": 0.3811,
+          "dust": 0.0156,
+          "road": 1.5302,
+          "cold": 0.7228,
+          "busy": 0.3198,
+          "move": 1.2384,
+          "catch": 1.1152,
+          "keep": 7.1597,
+          "path": 2.3538,
+          "cut": 0.3824
+        },
+        "scene": {
+          "pass": 1.2678,
+          "root": 1.2159,
+          "anchor": 0.7284,
+          "still": 0.3792,
+          "lock": 1.5106,
+          "limb": 0.4669,
+          "traffic": 0.8069,
+          "shine": 0.1516,
+          "dust": 0.572,
+          "brown": 0.4687,
+          "renew": 0.8988,
+          "cold": 0.7104,
+          "wide": 0.7992,
+          "gain": 0.2453,
+          "push": 1.2886,
+          "cut": 0.5006
+        }
+      },
+      "cautious": {
+        "sky": {
+          "wide": 0.8716,
+          "air": 0.5858,
+          "quiet": 0.1513,
+          "forgive": 0.4691,
+          "static": 0.4879,
+          "still": 0.8029,
+          "root": 0.7035,
+          "green": 1.9166,
+          "attach": 0.4684,
+          "wear": 1.356,
+          "repeat": 0.8935,
+          "shine": 0.317,
+          "dust": 0.026,
+          "road": 1.0271,
+          "cold": 0.191,
+          "busy": 0.0356,
+          "move": 1.3562,
+          "catch": 0.8774,
+          "keep": 1.8367,
+          "path": 1.7756,
+          "cut": 0.4582
+        }
+      },
+      "dual": {
+        "sky": {
+          "wide": 0.8716,
+          "air": 0.5858,
+          "quiet": 0.1513,
+          "forgive": 0.4691,
+          "static": 0.4879,
+          "still": 0.8029,
+          "root": 0.7035,
+          "green": 1.9166,
+          "attach": 0.4684,
+          "wear": 1.356,
+          "repeat": 0.8935,
+          "shine": 0.317,
+          "dust": 0.026,
+          "road": 1.0271,
+          "cold": 0.191,
+          "busy": 0.0356,
+          "move": 1.3562,
+          "catch": 0.8774,
+          "keep": 1.8367,
+          "path": 1.7756,
+          "cut": 0.4582
+        },
+        "scene": {
+          "pass": 1.1572,
+          "root": 0.7722,
+          "anchor": 1.1132,
+          "still": 0.8154,
+          "lock": 1.5266,
+          "limb": 0.6325,
+          "traffic": 0.6136,
+          "shine": 0.087,
+          "dust": 0.2277,
+          "brown": 0.3343,
+          "renew": 1.0166,
+          "cold": 0.2215,
+          "wide": 0.8191,
+          "gain": 0.4906,
+          "push": 1.734,
+          "cut": 0.5542
+        }
+      },
+      "widefield": {
+        "sky": {
+          "wide": 0.904,
+          "air": 0.5884,
+          "quiet": 0.4859,
+          "forgive": 0.4651,
+          "static": 1.351,
+          "still": 0.5448,
+          "root": 0.3946,
+          "green": 0.5957,
+          "attach": 0.4715,
+          "wear": 0.6862,
+          "repeat": 0.2736,
+          "shine": 0.239,
+          "dust": 0.1606,
+          "road": 1.421,
+          "cold": 0.1425,
+          "busy": 0.0507,
+          "move": 0.9459,
+          "catch": 1.5105,
+          "keep": 0.3481,
+          "path": 2.5572,
+          "cut": 0.3879
+        },
+        "scene": {
+          "pass": 1.2485,
+          "root": 0.3614,
+          "anchor": 0.9128,
+          "still": 0.3903,
+          "lock": 0.966,
+          "limb": 0.4088,
+          "traffic": 0.7723,
+          "shine": 0.0918,
+          "dust": 0.4165,
+          "brown": 0.1613,
+          "renew": 1.0297,
+          "cold": 0.7816,
+          "wide": 0.8909,
+          "gain": 0.5813,
+          "push": 1.6757,
+          "cut": 0.612
+        }
+      },
+      "sensitive": {
+        "sky": {
+          "wide": 1.0337,
+          "air": 0.7566,
+          "quiet": 0.4904,
+          "forgive": 0.5367,
+          "static": 1.858,
+          "still": 0.6801,
+          "root": 0.8012,
+          "green": 1.0551,
+          "attach": 0.8837,
+          "wear": 1.2872,
+          "repeat": 0.365,
+          "shine": 0.0389,
+          "dust": 0.1798,
+          "road": 1.2461,
+          "cold": 0.3072,
+          "busy": 0.4794,
+          "move": 1.0686,
+          "catch": 4.4252,
+          "keep": 7.9076,
+          "path": 2.5529,
+          "cut": 0.4155
+        },
+        "scene": {
+          "pass": 1.2485,
+          "root": 0.3614,
+          "anchor": 0.9128,
+          "still": 0.3903,
+          "lock": 0.966,
+          "limb": 0.4088,
+          "traffic": 0.7723,
+          "shine": 0.0918,
+          "dust": 0.4165,
+          "brown": 0.1613,
+          "renew": 1.0297,
+          "cold": 0.7816,
+          "wide": 0.8909,
+          "gain": 0.5813,
+          "push": 1.6757,
+          "cut": 0.612
+        }
+      }
+    },
+    "camera": {
+      "airspace": {
+        "mix": 0.2112,
+        "land": 0.53,
+        "shift": 1.07,
+        "firm": 1.32,
+        "template": 1.89,
+        "risk": 0.4603,
+        "cold": 0.8432,
+        "leaf": 0.93,
+        "give": 0.4752,
+        "glint": 0.45,
+        "dust": 0.4565,
+        "keep": 0.9014,
+        "traffic": 1.76,
+        "move": 4.4,
+        "sky": 0.3166,
+        "open": 0.6582,
+        "cut": 0.501
+      },
+      "openair": {
+        "mix": 0.2535,
+        "land": 0.6723,
+        "shift": 1.2235,
+        "firm": 1.42,
+        "template": 1.69,
+        "risk": 0.3476,
+        "cold": 0.3379,
+        "leaf": 0.92,
+        "give": 0.9348,
+        "glint": 0.39,
+        "dust": 0.5171,
+        "keep": 0.8911,
+        "traffic": 2.0271,
+        "move": 2.0708,
+        "sky": 2.551,
+        "open": 0.4295,
+        "cut": 0.3968
+      },
+      "perimeter": {
+        "mix": 0.2579,
+        "add": 0.9307,
+        "trust": 0.3076,
+        "stationary": 1.92,
+        "leaves": 0.95,
+        "initial": 0.8229,
+        "attachment": 0.5703,
+        "lights": 0.69,
+        "small": 0.434,
+        "road": 1.82,
+        "terrain": 0.0642,
+        "moving": 0.7632,
+        "drift": 0.3498,
+        "gain": 0.9148,
+        "rescue": 0.6982,
+        "hover": 0.2127,
+        "tiny": 1.9436,
+        "cut": 0.5057,
+        "classic": true
+      },
+      "skyline": {
+        "mix": 0.2112,
+        "land": 1.32,
+        "shift": 0.68,
+        "firm": 1.37,
+        "template": 1.85,
+        "risk": 0.4603,
+        "cold": 0.8432,
+        "leaf": 1.32,
+        "give": 0.4752,
+        "glint": 0.65,
+        "dust": 0.4565,
+        "keep": 0.9014,
+        "traffic": 2.0,
+        "move": 3.0,
+        "sky": 0.3166,
+        "open": 0.6582,
+        "cut": 0.502
+      },
+      "scene": {
+        "mix": 0.1584,
+        "land": 0.0699,
+        "shift": 1.229,
+        "firm": 1.4973,
+        "template": 1.7498,
+        "risk": 0.115,
+        "cold": 0.6045,
+        "leaf": 1.22,
+        "give": 0.4348,
+        "glint": 0.52,
+        "dust": 0.2609,
+        "keep": 0.7916,
+        "traffic": 2.0,
+        "move": 2.5712,
+        "sky": 0.2085,
+        "open": 0.2007,
+        "cut": 0.667
+      }
+    },
+    "survey": {
+      "detail": {
+        "detail": {
+          "base": 4,
+          "car": 1.3,
+          "wave": 1.9,
+          "floor": 0.12,
+          "unclear": 0.22,
+          "flare": 0.38,
+          "fixed": 1.35,
+          "again": 0.12,
+          "line": 1.5,
+          "start": 0.48,
+          "forgive": 1.0,
+          "save": 0.75,
+          "boost": 0.0
+        },
+        "tiny": {
+          "kind": 4,
+          "zone": 1.0,
+          "white": 0.16,
+          "quiet": 1.4,
+          "mass": 0.65,
+          "gain": 2.0,
+          "still": 1.0,
+          "margin": 0.07,
+          "visibility": 0.73,
+          "cut": 0.92
+        },
+        "threshold": 0.5,
+        "ids": [
+          4341,
+          2420
+        ]
+      },
+      "multiscale": {
+        "detail": {
+          "base": 4,
+          "car": 1.35,
+          "wave": 1.9,
+          "floor": 0.12,
+          "unclear": 0.22,
+          "flare": 0.54,
+          "fixed": 1.6,
+          "again": 0.8,
+          "line": 2.0,
+          "start": 1.05,
+          "forgive": 1.0,
+          "save": 1.08,
+          "boost": 1.7
+        },
+        "tiny": {
+          "kind": 3,
+          "zone": 1.25,
+          "white": 0.85,
+          "quiet": 1.9,
+          "mass": 0.4,
+          "gain": 2.0,
+          "still": 0.48,
+          "margin": 0.36,
+          "visibility": 0.73,
+          "cut": 0.92
+        },
+        "threshold": 0.5,
+        "ids": [
+          11,
+          981
+        ]
+      }
+    },
+    "semantic": {
+      "folder": "weights/landscape",
+      "hashes": {
+        "preprocessor_config.json": "8088c2597646d2a84effdfd11682ce70fd5e950c787fa86b4f4d9be706ddeef7",
+        "model.safetensors": "516b0b23acace639cc27739593881dda1c0010b3bec06aae138b615717fb8855",
+        "config.json": "de222958bcd41d63e57059ffb42bfedbe6dddc6f8ac61529af8558e86667d2cc"
+      }
+    },
+    "policy6": {
+      "base": {
+        "open": 0.6,
+        "floor": 0.6,
+        "path": 0.0,
+        "sensitivity": 2.0,
+        "continuity": 0.6,
+        "wall": 1.0,
+        "ground": 0.33,
+        "clutter": 0.78,
+        "initial": 0.0
+      },
+      "wide": {
+        "open": 1.6,
+        "floor": 0.0,
+        "path": 0.22,
+        "sensitivity": 5.5,
+        "continuity": 4.0,
+        "wall": 1.0,
+        "ground": 0.74,
+        "clutter": 0.52,
+        "initial": 0.11
+      }
+    },
+    "flight": {
+      "flight": {
+        "baseID": 2294,
+        "boost": 0.0,
+        "keep": 1.0,
+        "mute": 0.15,
+        "init": 1.15,
+        "quiet": 0.55,
+        "ground": 0.1,
+        "base": {
+          "gain": 3.0,
+          "follow": 0.0,
+          "viewGain": 0.75,
+          "stretch": 1.4,
+          "floor": 0.012,
+          "rescue": 0.0,
+          "static": 0.65,
+          "cold": 1.67,
+          "car": 1.0,
+          "land": 1.0,
+          "fragile": 1.0,
+          "backup": 1.0
+        },
+        "threshold": 0.5,
+        "trial": 1415
+      },
+      "range": {
+        "baseID": 1183,
+        "boost": 0.0,
+        "keep": 1.5,
+        "mute": 0.42,
+        "init": 0.55,
+        "quiet": 0.55,
+        "ground": 0.1,
+        "base": {
+          "gain": 3.0,
+          "follow": 1.5,
+          "viewGain": 0.75,
+          "stretch": 1.4,
+          "floor": 0.048,
+          "rescue": 1.25,
+          "static": 0.65,
+          "cold": 0.0,
+          "car": 1.0,
+          "land": 1.0,
+          "fragile": 1.4,
+          "backup": 1.0
+        },
+        "threshold": 0.5,
+        "trial": 3681
+      },
+      "shelter": {
+        "baseID": 25,
+        "boost": 2.4,
+        "keep": 1.5,
+        "mute": 0.15,
+        "init": 1.75,
+        "quiet": 0.14,
+        "ground": 2.8,
+        "base": {
+          "gain": 1.55,
+          "follow": 0.0,
+          "viewGain": 1.44,
+          "stretch": 0.9,
+          "floor": 0.012,
+          "rescue": 0.67,
+          "static": 0.65,
+          "cold": 0.72,
+          "car": 0.82,
+          "land": 3.8,
+          "fragile": 0.35,
+          "backup": 0.0
+        },
+        "threshold": 0.5,
+        "trial": 4
+      }
+    },
+    "regional": {
+      "horizon": {
+        "style": "scene",
+        "map": 3,
+        "gain": 1.35,
+        "loose": 0.25,
+        "extent": 1.24,
+        "rigid": 0.47,
+        "cold": 1.38,
+        "fallback": 0,
+        "keep": 1.14,
+        "road": 1.76,
+        "water": 1.23,
+        "clutter": 1.6,
+        "static": 0.74,
+        "ground": 0.16,
+        "body": 0.71,
+        "block": 0.08,
+        "trial": 2182,
+        "threshold": 0.5
+      },
+      "aerial": {
+        "style": "air",
+        "map": 3,
+        "gain": 1.35,
+        "loose": 0.7,
+        "extent": 2.8,
+        "rigid": 0.47,
+        "cold": 1.38,
+        "fallback": 1,
+        "keep": 0.0,
+        "road": 0.41,
+        "water": 1.0,
+        "clutter": 1.6,
+        "static": 0.1,
+        "ground": 0.0,
+        "body": 0.0,
+        "block": 0.68,
+        "trial": 322,
+        "threshold": 0.5
+      },
+      "general": {
+        "style": "wide",
+        "map": 4,
+        "gain": 0.0,
+        "loose": -0.03,
+        "extent": 1.0,
+        "rigid": 0.72,
+        "cold": 0.9,
+        "fallback": 0,
+        "keep": 0.85,
+        "road": 1.38,
+        "water": 0.82,
+        "clutter": 1.0,
+        "static": 0.1,
+        "ground": 0.87,
+        "body": 1.5,
+        "block": 0.27,
+        "trial": 3523,
+        "threshold": 0.5
+      },
+      "clear": {
+        "style": "air",
+        "map": 1,
+        "gain": 0.0,
+        "loose": -0.03,
+        "extent": 1.0,
+        "rigid": 0.72,
+        "cold": 1.38,
+        "fallback": 1,
+        "keep": 1.14,
+        "road": 0.84,
+        "water": 1.23,
+        "clutter": 1.0,
+        "static": 0.31,
+        "ground": 0.0,
+        "body": 0.0,
+        "block": 0.27,
+        "trial": 788,
+        "threshold": 0.5
+      }
+    },
+    "refined": {
+      "daylight": {
+        "detail": {
+          "base": 0,
+          "road": 1.6,
+          "rescue": 0.97,
+          "land": 0.7,
+          "exempt": 0.64,
+          "pardon": 0.9,
+          "fixed": 1.5,
+          "links": 2.1,
+          "edge": 1.2,
+          "glare": 0.54,
+          "first": 1.15,
+          "gain": 0.0
+        },
+        "tiny": {
+          "kind": 2,
+          "cut": 0.9,
+          "zone": 1.15,
+          "light": 0.17,
+          "passive": 0.33,
+          "white": 0.46,
+          "ring": 2.1,
+          "start": 0.45,
+          "clean": 1.58,
+          "mass": 0.57
+        },
+        "threshold": 0.5,
+        "ids": [
+          437,
+          2592,
+          "context"
+        ]
+      },
+      "reach": {
+        "detail": {
+          "base": 0,
+          "road": 0.65,
+          "rescue": 0.97,
+          "land": 0.22,
+          "exempt": 0.35,
+          "pardon": 1.4,
+          "fixed": 0.82,
+          "links": 2.1,
+          "edge": 0.88,
+          "glare": 0.54,
+          "first": 1.15,
+          "gain": 0.0
+        },
+        "tiny": {
+          "kind": 2,
+          "cut": 0.9,
+          "zone": 1.15,
+          "light": 0.17,
+          "passive": 0.33,
+          "white": 0.46,
+          "ring": 2.1,
+          "start": 0.45,
+          "clean": 1.58,
+          "mass": 0.57
+        },
+        "threshold": 0.5,
+        "ids": [
+          437,
+          2592
+        ]
+      },
+      "calm": {
+        "detail": {
+          "base": 3,
+          "road": 1.0,
+          "rescue": 0.0,
+          "land": 2.8,
+          "exempt": 1.0,
+          "pardon": 0.27,
+          "fixed": 0.82,
+          "links": 2.1,
+          "edge": 0.27,
+          "glare": 0.83,
+          "first": 0.91,
+          "gain": 0.0
+        },
+        "tiny": {
+          "kind": 4,
+          "cut": 0.72,
+          "zone": 0.78,
+          "light": 0.37,
+          "passive": 0.33,
+          "white": 0.28,
+          "ring": 0.61,
+          "start": 0.21,
+          "clean": 1.58,
+          "mass": 0.34
+        },
+        "threshold": 0.5,
+        "ids": [
+          3508,
+          3590
+        ]
+      },
+      "extra": {
+        "detail": {
+          "base": 0,
+          "road": 0.65,
+          "rescue": 0.97,
+          "land": 0.22,
+          "exempt": 0.35,
+          "pardon": 1.4,
+          "fixed": 0.82,
+          "links": 2.1,
+          "edge": 0.88,
+          "glare": 0.54,
+          "first": 1.15,
+          "gain": 0.0
+        },
+        "tiny": {
+          "kind": 6,
+          "cut": 0.9,
+          "zone": 1.42,
+          "light": 0.73,
+          "passive": 0.33,
+          "white": 0.92,
+          "ring": 1.32,
+          "start": 0.21,
+          "clean": 1.58,
+          "mass": 1.0
+        },
+        "threshold": 0.5,
+        "ids": [
+          437,
+          1947
+        ]
+      }
+    },
+    "tiny": [
+      {
+        "file": "weights/tiny/geometry.safetensors",
+        "sha": "0be34ed5cee3d4bf05518205f85630c18564f2efc587861678ced8c41661b90d",
+        "joint": false
+      },
+      {
+        "file": "weights/tiny/temporal.safetensors",
+        "sha": "4330321a3e091f88e839508ec9d7a9ebf50eace28fcf0dc9ed14f577f5663970",
+        "joint": true
+      },
+      {
+        "file": "weights/tiny/small.safetensors",
+        "sha": "70410f9786931745ca30a8d0e0938bc85eea29932d20610309e3290ccd498e5d",
+        "joint": true
+      }
+    ],
+    "verifiers": [
+      {
+        "name": "net0",
+        "file": "weights/verifiers/net0.json",
+        "sha": "b244dceab4c83778a1e637c5d31cdc25dc7bfb2f7b51d5a77d81fc5f0f7f4a7a"
+      },
+      {
+        "name": "net1",
+        "file": "weights/verifiers/net1.json",
+        "sha": "8ea0c2de573e498583b4a955a931dc9455e32cb81988d41f916b15f751cb29c2"
+      },
+      {
+        "name": "net2",
+        "file": "weights/verifiers/net2.json",
+        "sha": "b63abba0a98db081b78677632a28ffc71157fe2cbad5991458c4af45e1609125"
+      },
+      {
+        "name": "net3",
+        "file": "weights/verifiers/net3.json",
+        "sha": "243b4efdc679418c73a5d14b903638ffb431439620d85f0e50a01fbda037b79f"
+      },
+      {
+        "name": "net4",
+        "file": "weights/verifiers/net4.json",
+        "sha": "d04e14c9006ef5df1950f55f35d0e67ac18f9eee5961919a7624ca56ce5b2a4e"
+      },
+      {
+        "name": "net5",
+        "file": "weights/verifiers/net5.json",
+        "sha": "72e5bc05c857b15a01f3ef6816744949775757110eac76f9fa8c714e32643a46"
+      }
+    ],
+    "enhancements": {
+      "noAlign": {
+        "flex": 0.64,
+        "boost": 0.75,
+        "anchor": 1.0,
+        "first": 0.17,
+        "mode": 2,
+        "sky": 1.0,
+        "known": 0.0,
+        "motion": 2.6,
+        "track": 2.0,
+        "cut": 8.0,
+        "penalty": 1.9,
+        "guard": 1.5,
+        "structure": 1.3,
+        "lift": 0.0,
+        "threshold": 0.5,
+        "trial": 1851,
+        "recurring": 0.0
+      },
+      "open": {
+        "flex": 1.0,
+        "boost": 0.4,
+        "anchor": 1.0,
+        "first": 0.17,
+        "mode": 2,
+        "sky": 8.0,
+        "known": 0.0,
+        "motion": 1.6,
+        "track": 0.0,
+        "cut": 6.0,
+        "penalty": 1.4,
+        "guard": 0.0,
+        "structure": 0.65,
+        "lift": 0.0,
+        "threshold": 0.5,
+        "trial": 1274,
+        "recurring": 0.0
+      }
+    }
+  },
+  "pilot": {
+    "evidence": {
+      "weights": {
+        "high": 0.227,
+        "firm": 0.567,
+        "supported": 0.18
+      },
+      "limits": {
+        "paired": 0.9,
+        "path": 0.22
+      },
+      "cut": 0.664,
+      "lag": 2
+    },
+    "add": {
+      "weights": {
+        "rank": 0.024,
+        "match": 0.6,
+        "local": 0.376
+      },
+      "limits": {
+        "active": 0.6,
+        "ground": 0.65,
+        "bright": 0.62
+      },
+      "cut": 0.77545,
+      "lag": 2
+    }
+  },
+  "photo": {
+    "rules": [
+      {
+        "weights": {
+          "aspect": 0.204,
+          "hard-09": 0.24,
+          "continuity": 0.372,
+          "resolved": 0.416,
+          "rolloff": 0.188
+        },
+        "cut": 0.59825
+      }
+    ],
+    "minimum": 7.0
+  },
+  "fusion": {
+    "v16": {
+      "config": {
+        "sky": 0.24,
+        "rough": 0.72,
+        "guard": 1,
+        "traffic": 0.87,
+        "pair": 0.72,
+        "strong": 0.58,
+        "early": 0.76,
+        "recover": 1,
+        "network": 0.0,
+        "dynamic": 0.07,
+        "penalty": 0.55,
+        "street": 0.56,
+        "score": 0.035,
+        "size": 5,
+        "minimum": 0.23,
+        "trail": 0.14,
+        "motion": 0.06,
+        "single": 0.32,
+        "track": 0.58,
+        "fixed": 0.18,
+        "cut": 0.66
+      },
+      "verifier": null,
+      "selection": "balanced-any",
+      "development": {
+        "field": 2798,
+        "open": 1346,
+        "mixed": 561,
+        "trees": 402,
+        "walls": 411,
+        "hover": 88,
+        "dark": 330,
+        "bright": 483,
+        "ordinary": 25,
+        "clouds": 241,
+        "insects": 663,
+        "fliers": 3097,
+        "empty": 128,
+        "wrong": 2447,
+        "badNormal": 54
+      }
+    }
+  },
+  "optics": {
+    "resolved": {
+      "weights": [
+        0.23358,
+        0.11158,
+        0.0,
+        0.0,
+        0.6063,
+        0.04855,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cut": 0.7415606
+    },
+    "distinct": {
+      "weights": [
+        0.49715,
+        0.19654,
+        0.0,
+        0.0,
+        0.04906,
+        0.00943,
+        0.0,
+        0.02195,
+        0.22588
+      ],
+      "cut": 0.5122834
+    }
+  }
+}
