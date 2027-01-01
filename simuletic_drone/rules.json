@@ -149,15 +149,15 @@
     "rankers": {
       "small279": {
         "file": "weights/ranking/small279.json",
-        "sha": "3dfe69e8967d706ae2c7b4ac6f17e634bc06ae02626e557a437b00791f9b627c"
+        "sha": "0cf397a9c8ddc6dee0aa4120e718b5e3eb0c8726baa604bbc25a88c4d0d53a45"
       },
       "mixed51": {
         "file": "weights/ranking/mixed51.json",
-        "sha": "c42d771daec0492b9689713c460a133b04c7af9505725720451f892823d345f7"
+        "sha": "052f96914a69ff6ae01d0494485715d3b6f26bc65ab800e970c5d6e312f7bff5"
       },
       "mixed101": {
         "file": "weights/ranking/mixed101.json",
-        "sha": "7be84b45301a1b809e3013b69b0d1127eacf9be4905ef22f80a66ae7713fff2d"
+        "sha": "95b2770178064d33f2b12d08294c678109f1c74cba4402d7e2b368bb897c290c"
       }
     },
     "models": {
@@ -167,8 +167,8 @@
         "folder": "weights/site",
         "size": 640,
         "hashes": {
-          "model.safetensors": "3c5b8a025a220c34abb330f5d5fd3813fd2fd09c593c8183ec6cef98ffa5540b",
-          "config.json": "0992fb68dc6736915db02973b3d723e07636d975629f4ea39b726d9d34bdb766"
+          "model.safetensors": "9bd34843f57029f6301f7ea39389346e7817cf328469b65dfdc0178d7a1ba964",
+          "config.json": "c0697c51fce52423b176ddd838998b51de3b12d31911494cca548d61916bf7e6"
         }
       },
       "c": {
@@ -177,8 +177,8 @@
         "folder": "weights/mixed",
         "size": 640,
         "hashes": {
-          "model.safetensors": "92f03c56689fd1a37cc5c4ca5550c89d85fed8d82eaee7447ba77df6058a4464",
-          "config.json": "0992fb68dc6736915db02973b3d723e07636d975629f4ea39b726d9d34bdb766"
+          "model.safetensors": "b992ca7d62d384a0100e23f88379543af21b32a6ae80540420c0de0a6551a257",
+          "config.json": "c0697c51fce52423b176ddd838998b51de3b12d31911494cca548d61916bf7e6"
         }
       },
       "5": {
@@ -187,8 +187,8 @@
         "folder": "weights/small",
         "size": 640,
         "hashes": {
-          "model.safetensors": "40d915d4d55065ce2946700d253a3ab2e414b3b7cf91f591491a994d9b6f163a",
-          "config.json": "0992fb68dc6736915db02973b3d723e07636d975629f4ea39b726d9d34bdb766"
+          "model.safetensors": "f0c81c194c28c4797f8454c6646901054960892db2ac7ee510a8088113b11175",
+          "config.json": "c0697c51fce52423b176ddd838998b51de3b12d31911494cca548d61916bf7e6"
         }
       },
       "objects": {
@@ -207,8 +207,8 @@
         "size": 640,
         "tag": "flow4/640m",
         "hashes": {
-          "model.safetensors": "f2b0821be98b5e2b0dda08559c7671544f9bf5b009047166820e7becae9165b0",
-          "config.json": "0992fb68dc6736915db02973b3d723e07636d975629f4ea39b726d9d34bdb766"
+          "model.safetensors": "38dac82bccdd897bae0251ab1998043756cd37a6b7fcb0300d80649e7792849d",
+          "config.json": "c0697c51fce52423b176ddd838998b51de3b12d31911494cca548d61916bf7e6"
         }
       },
       "sequence": {
@@ -217,7 +217,7 @@
         "size": 640,
         "tag": "streak/640m",
         "hashes": {
-          "model.safetensors": "b733c61a285b8a5b8d7d25e553647b0fda46c1927ea325bb8a14e670cf221a86"
+          "model.safetensors": "919bc0a1a587172404bd06ca387adbaebe0688ada1a13c63eed44d28727d7493"
         }
       },
       "high": {
@@ -226,29 +226,29 @@
         "size": 960,
         "tag": "streak/960m",
         "hashes": {
-          "model.safetensors": "b733c61a285b8a5b8d7d25e553647b0fda46c1927ea325bb8a14e670cf221a86"
+          "model.safetensors": "919bc0a1a587172404bd06ca387adbaebe0688ada1a13c63eed44d28727d7493"
         }
       }
     },
     "native": {
       "simple": {
         "file": "weights/native/simple.safetensors",
-        "sha": "87743109cb60ae521c1347a01691b54778aaeb48f9d196f4110dad465a8e7028",
+        "sha": "d0cb8185f53b138abdb82735ece298c9e069d9a31b2f8a6ec53eaa3bfd98d06c",
         "mode": "stats"
       },
       "quality": {
         "file": "weights/native/quality.safetensors",
-        "sha": "6f447231295d3b1fa0f656f6bdc8eb33978da12928143b42b05e78a70d9f9e34",
+        "sha": "ef5e16a1d71965fe9517ee44f9eab565e8d6c295051dc60670d509f4f9ea2f3c",
         "mode": "stats"
       },
       "motion": {
         "file": "weights/native/motion.safetensors",
-        "sha": "620aaa130da76beb06364eb68dda2028825957b25e86810986f945ab4d0255a2",
+        "sha": "f43fffbe33ce4018f26decce5fca8581afeddc53374d0ac25118d5246b070c77",
         "mode": "joint"
       },
       "patches": {
         "file": "weights/native/patches.safetensors",
-        "sha": "621668e12a7e7bb89b70bafccb5276e3b237eee1b435de802dc5faef12d18846",
+        "sha": "c75e116d60083ae47ceed0cf8b9f34c1a9b94555f1a922a57cace75e0927062c",
         "mode": "joint"
       }
     },
@@ -286,11 +286,11 @@
     "support14": [
       {
         "file": "weights/support14/fixture0.safetensors",
-        "sha": "7e5a7eeaf736ed39a007b8b9a99d5ff02c4283ba839fc65578ecbc37f244fb4f"
+        "sha": "91e721e24473109cd5eeba9f30eb938021965b6390af43fe722f32e3b54098e9"
       },
       {
         "file": "weights/support14/fixture1.safetensors",
-        "sha": "5116f4c6dc44537dfd209800dc9f64d908ae12da05b870011bb707ccd428034d"
+        "sha": "312e57b0ba973d5f6a39f06a8c4378612c54c1e2b4ce74c772a3ddf9ac2e2e5b"
       }
     ],
     "outdoor": {
@@ -1170,17 +1170,17 @@
     "tiny": [
       {
         "file": "weights/tiny/geometry.safetensors",
-        "sha": "0be34ed5cee3d4bf05518205f85630c18564f2efc587861678ced8c41661b90d",
+        "sha": "fac104c6c786221641083df5bd23e160c6c27ecfa604e9ed8576cfb3f46f3835",
         "joint": false
       },
       {
         "file": "weights/tiny/temporal.safetensors",
-        "sha": "4330321a3e091f88e839508ec9d7a9ebf50eace28fcf0dc9ed14f577f5663970",
+        "sha": "be0c69e66c569eb89af0e558dfd39d91fef0d269df904ec50b2f0620127ccd38",
         "joint": true
       },
       {
         "file": "weights/tiny/small.safetensors",
-        "sha": "70410f9786931745ca30a8d0e0938bc85eea29932d20610309e3290ccd498e5d",
+        "sha": "9678a86996b06302e358482c605c2798bba3096ff6384b0a594ed16c84d64d37",
         "joint": true
       }
     ],
@@ -1188,32 +1188,32 @@
       {
         "name": "net0",
         "file": "weights/verifiers/net0.json",
-        "sha": "b244dceab4c83778a1e637c5d31cdc25dc7bfb2f7b51d5a77d81fc5f0f7f4a7a"
+        "sha": "c43590ce8a421845c397ff77fa9f34e48ffbd75b6831d4ad23db7d6d9564cb24"
       },
       {
         "name": "net1",
         "file": "weights/verifiers/net1.json",
-        "sha": "8ea0c2de573e498583b4a955a931dc9455e32cb81988d41f916b15f751cb29c2"
+        "sha": "dfecc5939d9d026455de5b06a16259a7ee634106a855bccfbea624b927abef6a"
       },
       {
         "name": "net2",
         "file": "weights/verifiers/net2.json",
-        "sha": "b63abba0a98db081b78677632a28ffc71157fe2cbad5991458c4af45e1609125"
+        "sha": "8888e3324c757622ed8f8f1849c91b98685b4ccc17da0587cadea316d6d98ea2"
       },
       {
         "name": "net3",
         "file": "weights/verifiers/net3.json",
-        "sha": "243b4efdc679418c73a5d14b903638ffb431439620d85f0e50a01fbda037b79f"
+        "sha": "78fdbc61918d6ac365bae30ea99614295be2c7a038826669c7af5244ae984b77"
       },
       {
         "name": "net4",
         "file": "weights/verifiers/net4.json",
-        "sha": "d04e14c9006ef5df1950f55f35d0e67ac18f9eee5961919a7624ca56ce5b2a4e"
+        "sha": "2c4d926ac2bcfe2d13185dd2f9775e93b0c856bff26e5076311820add67bbc84"
       },
       {
         "name": "net5",
         "file": "weights/verifiers/net5.json",
-        "sha": "72e5bc05c857b15a01f3ef6816744949775757110eac76f9fa8c714e32643a46"
+        "sha": "265a728c041c96f8ae5cd2f92604e97175aecc7a3d70f241e9ad83059fe39171"
       }
     ],
     "enhancements": {
